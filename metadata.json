@@ -1,0 +1,8 @@
+{
+  "name": "Terrabricks Premium",
+  "description": "Linktree de luxo cinematográfico com objetos 3D para a Terrabricks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
